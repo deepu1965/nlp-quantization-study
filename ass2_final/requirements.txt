@@ -1,0 +1,34 @@
+# Core ML Libraries
+torch>=2.7.1
+torchvision>=0.22.1
+torchaudio>=2.7.1
+
+# Hugging Face Ecosystem
+transformers>=4.36.0
+datasets>=2.14.0
+tokenizers>=0.14.0
+accelerate>=0.25.0
+evaluate>=0.4.0
+pyarrow>=14.0.1
+# Quantization Libraries
+bitsandbytes>=0.41.0
+
+# Data Science & Visualization
+numpy>=1.26.4
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
+psutil>=5.9.0
+GPUtil>=1.4.0
+
+# Jupyter (optional for analysis)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Configuration & Logging
+pyyaml>=6.0
+wandb>=0.15.0  # Optional for experiment tracking
